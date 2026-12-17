@@ -1,0 +1,25 @@
+build/
+ui/**/bin/
+ui/**/obj/
+*.user
+.vs/
+captures/
+btp/
+__pycache__/
+driver/packages/
+
+# compiler and package outputs
+*.pdb
+*.ilk
+*.obj
+*.sys
+*.cat
+*.cer
+*.exe
+*.dll
+*.zip
+*.msi
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

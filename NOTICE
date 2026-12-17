@@ -1,0 +1,32 @@
+AAC A2DP for Windows
+Copyright 2026 yariktop133 and contributors
+
+This project is based on LDAC A2DP for Windows (Apache-2.0). The LDAC
+codec and libldac were removed; this AAC-only build adds the FDK AAC
+encoder and the AAC/LATM A2DP protocol work.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for
+the third-party components listed below, which keep their own licenses.
+
+Third-party software:
+
+* SBC encoder (third_party/sbc_encoder) - from the Android Open Source
+  Project, platform/packages/modules/Bluetooth, system/embdrv/sbc/encoder.
+  Copyright 1999-2012 Broadcom Corporation. Apache License 2.0
+  (third_party/sbc_encoder/LICENSE, third_party/sbc_encoder/SOURCE.md).
+
+* FDK AAC (third_party/fdk-aac) - the Fraunhofer FDK AAC Codec Library for
+  Android, version 2.0.3, used for AAC-LC encoding. Copyright 1995-2018
+  Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
+  Its license is in third_party/fdk-aac/NOTICE; the complete text is also
+  shipped as FDK-AAC-NOTICE.txt. AAC patent licenses may be required for
+  encoding/decoding AAC; the FDK license grants no patent license. See
+  https://www.via-la.com/ for the AAC patent pool.
+
+The ACX render circuit and WaveRT stream timing in driver/AacA2dp/audio.c
+follow the structure of the Windows-driver-samples ACX AudioCodec sample
+(Microsoft, MIT License); no sample code is included.
+
+Windows is a trademark of Microsoft Corporation. Apple and AirPods are
+trademarks of Apple Inc. This project is not affiliated with or endorsed by
+Microsoft, Apple, or Fraunhofer.
